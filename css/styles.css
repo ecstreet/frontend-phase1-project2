@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css2?family=Life+Savers:wght@400;700;800&family=Schoolbell&display=swap");
+
+* {
+  margin: 0;
+}
+
+body {
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-image: url("../img/Clouds3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  border-style: solid;
+  border-width: 2px;
+  border-color: lightskyblue;
+  margin: 0.5%;
+  padding: 0.7em;
+}
+
+h1 {
+  font-family: "Schoolbell";
+  font-size: 50px;
+}
+
+header p {
+  font-family: "Schoolbell";
+  font-size: 30px;
+}
+
+main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 3fr 3fr;
+  gap: 10px;
+  padding: 5px;
+}
+
+article {
+  background-color: rgb(255, 255, 159);
+  border: solid 2px lightskyblue;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+article div h2 {
+  font-family: "Schoolbell";
+  font-size: 30px;
+  text-align: center;
+}
+
+article p {
+  font-family: "Schoolbell";
+  font-size: 25px;
+  text-align: center;
+}
+
+article img {
+  width: 50%;
+  display: block;
+  margin-top: 25px;
+  margin-bottom: 16px; /* Space between the image and the text below it */
+  border-radius: 10px;
+  background-color: white;
+  border: solid 3px lightskyblue;
+  padding: 0.2em;
+}
+
+article a {
+  background-color: white;
+  border: solid 2px lightskyblue;
+  padding: 0.3em;
+}
+
+#section-1 {
+  background-color: rgb(255, 255, 159);
+  grid-column: 1 / -1;
+}
+
+#section-1 div h2 {
+  font-family: "Schoolbell";
+  font-size: 40px;
+  text-align: center;
+  margin-top: 10px;
+  margin-left: 75px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+#section-1 div img {
+  max-width: 100%;
+  height: auto;
+  background-color: white;
+  border: solid 3px lightskyblue;
+  border-radius: 10px;
+  padding: 0.3em;
+  float: left;
+  clear: left;
+  margin-right: 30px;
+  margin-bottom: 20px;
+}
+
+#section-1 div li {
+  font-family: "Schoolbell";
+  font-size: 25px;
+  text-align: left;
+  margin-top: 15px;
+  padding-right: 50px;
+}
+
+#section-1 div h3 {
+  font-family: "Schoolbell";
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: -20px;
+}
+
+#section-1 div p {
+  font-family: "Schoolbell";
+  font-size: 25px;
+  margin-right: 10px;
+  margin-left: -175px;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+  height: 200px; /* Example container height */
+}
+
+#section-2 {
+  background-color: rgb(255, 255, 159);
+  grid-column: 1 / -1;
+}
+
+#section-2 div h2 {
+  font-family: "Schoolbell";
+  font-size: 30px;
+  text-align: center;
+  margin-top: 15px;
+  margin-left: 75px;
+  margin-right: 10px;
+  margin-bottom: 20px;
+}
+
+#section-2 div img {
+  max-width: 100%;
+  height: auto;
+  background-color: white;
+  border: solid 3px lightskyblue;
+  border-radius: 10px;
+  padding: 0.3em;
+  float: left;
+  margin-right: 25px;
+  margin-bottom: 20px;
+}
+
+#section-2 div h3 {
+  font-family: "Schoolbell";
+  font-size: 30px;
+  margin-top: 30px;
+  margin-right: 50px;
+}
+
+.logo-container p {
+  font-family: "Schoolbell";
+  font-size: 25px;
+  margin-left: -350px;
+  margin-right: 10px;
+}
+
+.logo-container img,
+.logo-container svg {
+  height: 75px; /* Adjust to your target size */
+  width: auto; /* Preserves aspect ratio */
+  max-width: 100%; /* Prevents overflow inside the container */
+  display: block;
+}
+
+footer {
+  font-family: "Schoolbell";
+  font-size: 18px;
+  background-color: rgb(170, 222, 255);
+  text-align: center;
+  padding: 0.5em;
+}
